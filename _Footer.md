@@ -1,1 +1,0 @@
-(c)[ulg](http://ulg0.blogspot.jp/)
