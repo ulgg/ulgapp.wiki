@@ -1,3 +1,5 @@
-URF Omikuji is a sacred lot. a kind of fortune-telling.
+URF Omikuji Document
 
-1. 
+URF Omikuji is a sacred lots. a kind of fortune-telling.
+
+1. How to use?
