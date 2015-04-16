@@ -11,4 +11,4 @@ Click the "Draw" button.
 
 Your luck rank will be displayed.
 
-You can watch the match detail on LoL official page by clicking "Match History" below.
+You can watch the match detail on LoL official page from the link "Match History" below.
