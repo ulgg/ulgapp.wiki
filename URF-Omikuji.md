@@ -4,7 +4,7 @@ URF Omikuji is sacred lots. A kind of fortune-telling. The result luck rank depe
 ## 2. Demo
 
 1. Access here.
-  http://ulgapp.appspot.com/urf/urfquiz.html
+  [http://ulgapp.appspot.com/urf/urfquiz.html](http://ulgapp.appspot.com/urf/urfquiz.html)
 
 2. Click the "Draw" button.
 
@@ -15,14 +15,16 @@ URF Omikuji is sacred lots. A kind of fortune-telling. The result luck rank depe
 ![URF Omikuji Demo](http://2.bp.blogspot.com/-zKldC4UVL_A/VTF_yB8gDtI/AAAAAAAADWM/PceXhR96rVE/s1600/20150418_URF_Omikuji_demo.png)
 
 ## 3. Program
-### 3-1. Environment
+### 3-1. Equipments
 Server : Google App Engine
 
 Language : Java, JavaScript, ajax, HTML
 
+IDE : Eclipse
+
 Browser: Chrome
 
-IDE : Eclipse
+API : [Riot API](https://developer.riotgames.com/api/methods)
 
 ### 3-2. Flow
 1. Pick time randomly with 5 minute offset
