@@ -14,5 +14,12 @@ URF Omikuji is sacred lots. A kind of fortune-telling. The result luck rank depe
 
 ![URF Omikuji Demo](http://2.bp.blogspot.com/-zKldC4UVL_A/VTF_yB8gDtI/AAAAAAAADWM/PceXhR96rVE/s1600/20150418_URF_Omikuji_demo.png)
 
-## 3. Program Flow
+## 3. Program
+### 3-1. Environment
+Server : Google App Engine
+Language : Java, JavaScript, ajax, HTML
+Browser: Chrome
+IDE : Eclipse
 
+### 3-2. Flow
+![URF Omikuji Program Flow](http://2.bp.blogspot.com/-q5-foKHOid4/VTGNyYBVv8I/AAAAAAAADWk/zW8MvhzjRoU/s1600/20150418_URF_Omikuji_system.png)
