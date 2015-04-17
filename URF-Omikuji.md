@@ -37,8 +37,10 @@ IDE : Eclipse
 
 (1-5)Put the data into JSON and return to the client.
 
+
 (2)Client
 
 (2-1)Parse JSON and put them on HTML by using JavaScript and ajax.
+
 
 ![URF Omikuji Program Flow](http://2.bp.blogspot.com/-q5-foKHOid4/VTGNyYBVv8I/AAAAAAAADWk/zW8MvhzjRoU/s1600/20150418_URF_Omikuji_system.png)
