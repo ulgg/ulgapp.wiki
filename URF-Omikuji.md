@@ -26,6 +26,7 @@ IDE : Eclipse
 
 ### 3-2. Flow
 (1)Server
+
 (1-1)Pick time randomly with 5 minute offset
 
 (1-2)Call API(api-challenge-v4.1) and get an URF match id list.
@@ -37,6 +38,7 @@ IDE : Eclipse
 (1-5)Put the data into JSON and return to the client.
 
 (2)Client
+
 (2-1)Parse JSON and put them on HTML by using JavaScript and ajax.
 
 ![URF Omikuji Program Flow](http://2.bp.blogspot.com/-q5-foKHOid4/VTGNyYBVv8I/AAAAAAAADWk/zW8MvhzjRoU/s1600/20150418_URF_Omikuji_system.png)
