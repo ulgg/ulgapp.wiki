@@ -7,7 +7,7 @@ LoL reGraph is a application to see a game result graph again.
   [http://ulgapp.appspot.com/bilgewater/](http://ulgapp.appspot.com/bilgewater/)
 
 2. Select a match by 2 ways.
-  1. Select a Match ID from the select box ①.
+  1. Select a Match ID of Black Market Samples from the select box ①.
   2. Enter a Match ID in input box ② and click the "Draw"1 button③. *(1)How to get Match ID
 
 3. A graph'll be drawn below.
