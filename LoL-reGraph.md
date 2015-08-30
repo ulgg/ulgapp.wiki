@@ -4,7 +4,7 @@ LoL reGraph is a application to see a game result graph again.
 ## 2. Demo
 
 1. Access here.
-  [http://ulgapp.appspot.com/bilgewater/index.html](http://ulgapp.appspot.com/bilgewater/)
+  [http://ulgapp.appspot.com/bilgewater/](http://ulgapp.appspot.com/bilgewater/)
 
 2. Select a match by 2 ways.
   1. Select a Match ID from the select box ①.
